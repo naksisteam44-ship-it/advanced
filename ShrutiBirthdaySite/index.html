@@ -1,0 +1,1262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Shruti Sharma ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --pink: #ff6fae;
+    --rose: #ff9fc7;
+    --dark: #60364d;
+    --cream: #fff8fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+    background: #fff7fb;
+    overflow-x: hidden;
+}
+
+/* Animated background */
+
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    bottom: -30px;
+    opacity: .45;
+    animation: floatUp linear infinite;
+    color: #ff8fbd;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+main, .topbar {
+    position: relative;
+    z-index: 1;
+}
+
+/* Navigation */
+
+.topbar {
+    position: sticky;
+    top: 0;
+    background: #fff9fce8;
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 6%;
+    border-bottom: 1px solid #ffe0ed;
+    z-index: 5;
+}
+
+.brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+}
+
+.nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: var(--dark);
+    text-decoration: none;
+    font-size: .88rem;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.nav a:hover {
+    background: #ffe5f0;
+}
+
+/* General sections */
+
+section {
+    padding: 76px 7%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-head {
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.section-head h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    margin: 8px 0;
+    color: #bd4c82;
+}
+
+.section-head p {
+    color: #91677b;
+    line-height: 1.7;
+}
+
+.eyebrow {
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    font-size: .72rem;
+    color: #d65c93;
+    font-weight: 700;
+}
+
+.panel {
+    background: #fff;
+    border: 1px solid #ffe1ed;
+    border-radius: 28px;
+    padding: clamp(20px, 4vw, 38px);
+    box-shadow: 0 15px 45px #d77ca014;
+}
+
+/* Buttons */
+
+.btn {
+    border: 0;
+    border-radius: 30px;
+    padding: 13px 22px;
+    background: linear-gradient(120deg, #ff70ac, #e85c9b);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 22px #ec75a94a;
+    transition: .2s;
+    font-size: .95rem;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px #ec75a966;
+}
+
+.btn.secondary {
+    background: white;
+    color: #c94e89;
+    border: 1px solid #ffc5dc;
+    box-shadow: none;
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Opening screen */
+
+#intro {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at 50% 35%, #fff 0, #ffe8f2 48%, #ffc6dc 100%);
+    z-index: 20;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 25px;
+    transition: opacity .8s, visibility .8s;
+}
+
+#intro.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.intro-inner {
+    max-width: 650px;
+}
+
+.bunny {
+    font-size: clamp(5rem, 17vw, 9rem);
+    display: inline-block;
+    animation: bounce 1.4s infinite;
+}
+
+.intro-title {
+    font: clamp(2rem, 6vw, 3.7rem) 'Playfair Display', serif;
+    color: #c94e89;
+    margin: 8px;
+}
+
+.intro-sub {
+    color: #94627b;
+    line-height: 1.7;
+    margin: 12px auto 24px;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-18px) rotate(5deg);
+    }
+}
+
+/* Main birthday section */
+
+.hero {
+    min-height: 88vh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.hero-card {
+    max-width: 850px;
+    background: #ffffffc9;
+    border: 1px solid #ffe0ed;
+    border-radius: 34px;
+    padding: clamp(28px, 6vw, 66px);
+    box-shadow: 0 25px 80px #ed9cbd24;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    font-size: clamp(2.8rem, 8vw, 6rem);
+    line-height: 1.04;
+    margin: 16px 0;
+    color: #c94e89;
+}
+
+h1 span {
+    color: #ff91bd;
+}
+
+.subtitle {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 590px;
+    margin: 0 auto 25px;
+    color: #80546a;
+}
+
+.hero-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid white;
+    box-shadow: 0 12px 35px #d96d9c45;
+    margin: 20px auto;
+    display: block;
+    animation: heartbeat 2.8s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    8% { transform: scale(1.05); }
+    16% { transform: scale(1); }
+    24% { transform: scale(1.035); }
+}
+
+/* Friendship section */
+
+.friendship-section {
+    text-align: center;
+}
+
+.friendship-card {
+    max-width: 850px;
+    margin: auto;
+    background: linear-gradient(145deg, #fff, #fff0f6);
+    border: 1px solid #ffd5e7;
+    border-radius: 30px;
+    padding: clamp(22px, 5vw, 45px);
+    box-shadow: 0 18px 55px #d77ca020;
+    overflow: hidden;
+}
+
+.special-photo-wrap {
+    max-width: 340px;
+    margin: 10px auto 28px;
+    padding: 10px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 12px 40px #e66d9d35;
+    animation: photoFloat 4s ease-in-out infinite;
+}
+
+.special-photo {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    border-radius: 18px;
+}
+
+@keyframes photoFloat {
+    0%, 100% { transform: translateY(0) rotate(-1deg); }
+    50% { transform: translateY(-9px) rotate(1deg); }
+}
+
+.friendship-message {
+    max-width: 650px;
+    margin: auto;
+    color: #80546a;
+    font-size: 1.05rem;
+    line-height: 2;
+}
+
+.friendship-message h3 {
+    font-family: 'Playfair Display', serif;
+    color: #c94e89;
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+
+.heart-line {
+    color: #ef79aa;
+    font-size: 1.7rem;
+    margin-top: 18px;
+    letter-spacing: 8px;
+    animation: heartBeat 1.5s infinite;
+}
+
+@keyframes heartBeat {
+    50% { transform: scale(1.12); }
+}
+
+/* Wishes */
+
+.wish-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+}
+
+.wish-choice {
+    background: #fff5f9;
+    border: 1px solid #ffd6e6;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: left;
+    cursor: pointer;
+    color: var(--dark);
+    transition: .2s;
+}
+
+.wish-choice:hover {
+    transform: translateY(-4px);
+    background: #ffedf5;
+}
+
+.wish-choice b {
+    display: block;
+    color: #c94e89;
+    font-size: 1rem;
+    margin: 7px 0;
+}
+
+.wish-output {
+    margin-top: 22px;
+    min-height: 85px;
+    text-align: center;
+    padding: 18px;
+    background: #fff7fb;
+    border-radius: 18px;
+    line-height: 1.7;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+}
+
+/* Memories */
+
+.memory-wrap {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 28px;
+    align-items: center;
+}
+
+.memory-frame {
+    background: #fff;
+    padding: 13px;
+    border-radius: 24px;
+    box-shadow: 0 15px 45px #c95d8c24;
+    transform: rotate(-1deg);
+}
+
+.memory-frame img {
+    width: 100%;
+    height: 430px;
+    object-fit: contain;
+    background: #fff5f9;
+    border-radius: 16px;
+    display: block;
+}
+
+.memory-copy h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #c94e89;
+    margin: 0 0 12px;
+}
+
+.counter {
+    color: #b77a95;
+    font-size: .9rem;
+    margin: 12px 0;
+}
+
+.note {
+    font-size: .94rem;
+    line-height: 1.9;
+    color: #805d70;
+}
+
+/* Artwork gallery */
+
+.art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 15px;
+}
+
+.art-card {
+    background: white;
+    padding: 9px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #c95d8c17;
+    transition: .25s;
+    cursor: pointer;
+}
+
+.art-card:hover {
+    transform: translateY(-5px) rotate(.5deg);
+}
+
+.art-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #fff5f9;
+    border-radius: 12px;
+}
+
+.art-card p {
+    text-align: center;
+    margin: 9px 0 3px;
+    color: #b85b87;
+    font-weight: 600;
+    font-size: .88rem;
+}
+
+/* Video section */
+
+.video-box {
+    text-align: center;
+}
+
+.video-box video {
+    width: 100%;
+    max-height: 620px;
+    background: #271b24;
+    border-radius: 20px;
+}
+
+.video-description {
+    max-width: 700px;
+    margin: 0 auto 22px;
+    color: #80546a;
+    line-height: 1.9;
+}
+
+/* Lightbox */
+
+#lightbox {
+    position: fixed;
+    inset: 0;
+    background: #2b1724ef;
+    z-index: 30;
+    display: none;
+    place-items: center;
+    padding: 25px;
+}
+
+#lightbox.show {
+    display: grid;
+}
+
+#lightbox img {
+    max-width: min(92vw, 900px);
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 14px;
+}
+
+#lightbox button {
+    position: absolute;
+    right: 22px;
+    top: 18px;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #a36e87;
+    font-size: .9rem;
+    line-height: 1.8;
+}
+
+/* Mobile responsive */
+
+@media(max-width: 760px) {
+    .topbar {
+        align-items: flex-start;
+        gap: 8px;
+        flex-direction: column;
+    }
+
+    .memory-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .memory-frame img {
+        height: 340px;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+
+    .nav a {
+        padding: 6px 8px;
+    }
+
+    .hero {
+        min-height: 82vh;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<!-- Opening screen -->
+
+<div id="intro">
+    <div class="intro-inner">
+
+        <div class="bunny">🐰🎀</div>
+
+        <div class="eyebrow">A little page made with love</div>
+
+        <div class="intro-title">
+            Hey, Shruti Sharma!
+        </div>
+
+        <p class="intro-sub">
+            A beautiful person deserves a day full of happiness,
+            smiles and lovely memories. This little birthday page
+            has been made especially for you. Ready to begin?
+        </p>
+
+        <button class="btn" onclick="openSurprise()">
+            Open Your Birthday Page ✨
+        </button>
+
+    </div>
+</div>
+
+<!-- Artwork preview -->
+
+<div id="lightbox" onclick="closeLightbox()">
+    <button class="btn">✕ Close</button>
+    <img id="lightboxImg" alt="Artwork preview">
+</div>
+
+<!-- Navigation -->
+
+<header class="topbar">
+
+    <div class="brand">
+        little things, big love ♡
+    </div>
+
+    <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#friendship">Our Friendship</a>
+        <a href="#wishes">Wishes</a>
+        <a href="#memories">Memories</a>
+        <a href="#art">Art Gallery</a>
+        <a href="#video">Her Video</a>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- Birthday home -->
+
+<section class="hero" id="home">
+
+    <div class="hero-card">
+
+        <div class="eyebrow">
+            A day made just for you
+        </div>
+
+        <img
+            class="hero-photo"
+            src="assets/images/shruti.png"
+            alt="Shruti Sharma"
+        >
+
+        <h1>
+            Happy Birthday
+            <br>
+            <span>Shruti!</span> ♡
+        </h1>
+
+        <p class="subtitle">
+            May your world always be filled with happiness,
+            your heart with peace, and your life with beautiful
+            moments. Keep smiling, keep shining and never stop
+            being the wonderful person you are.
+        </p>
+
+        <div class="button-row">
+
+            <button class="btn"
+                onclick="document.querySelector('#wishes').scrollIntoView({behavior:'smooth'})">
+                Explore Your Wishes 💌
+            </button>
+
+            <button class="btn secondary"
+                onclick="toggleMusic()"
+                id="musicBtn">
+                ♫ Play Birthday Music
+            </button>
+
+        </div>
+
+        <p class="counter">
+            A beautiful soul deserves a beautiful celebration ✨
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Our friendship -->
+
+<section id="friendship" class="friendship-section">
+
+    <div class="section-head">
+
+        <div class="eyebrow">
+            A friendship worth keeping
+        </div>
+
+        <h2>One Special Memory ♡</h2>
+
+        <p>
+            Some people become an important part of our lives
+            without even trying.
+        </p>
+
+    </div>
+
+    <div class="friendship-card">
+
+        <div class="special-photo-wrap">
+
+            <img
+                class="special-photo"
+                src="assets/images/Special.jpeg"
+                alt="A special photo together"
+            >
+
+        </div>
+
+        <div class="friendship-message">
+
+            <h3>I'm genuinely glad you're my friend! 💗</h3>
+
+            <p>
+                Having a good friend like you is something I truly
+                appreciate. I'm really happy that our paths crossed
+                and that I got to know someone as wonderful as you.
+            </p>
+
+            <p>
+                Every friendship has its own little moments,
+                conversations, laughter and memories. And I hope
+                we keep creating many more of them together.
+            </p>
+
+            <p>
+                I wish you endless happiness, success and everything
+                beautiful that life has to offer. No matter how much
+                life changes or how busy things get, I hope our
+                friendship always stays strong.
+            </p>
+
+            <p>
+                Thank you for being such a good friend.
+                Keep smiling and keep being yourself.
+            </p>
+
+            <h3>
+                Here's to a friendship that lasts for a lifetime! ♡
+            </h3>
+
+            <div class="heart-line">
+                ♥ ♡ ♥
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Birthday wishes -->
+
+<section id="wishes">
+
+    <div class="section-head">
+
+        <div class="eyebrow">
+            Choose a little happiness
+        </div>
+
+        <h2>How Should We Wish You?</h2>
+
+        <p>
+            Pick any card and read a special birthday message.
+        </p>
+
+    </div>
+
+    <div class="panel">
+
+        <div class="wish-grid">
+
+            <button class="wish-choice" onclick="showWish(0)">
+                🌷
+                <b>Sweet & Lovely</b>
+                A soft, warm birthday wish
+            </button>
+
+            <button class="wish-choice" onclick="showWish(1)">
+                👑
+                <b>Queen for a Day</b>
+                A royal birthday message
+            </button>
+
+            <button class="wish-choice" onclick="showWish(2)">
+                🌈
+                <b>Dream Big</b>
+                A wish for your future
+            </button>
+
+            <button class="wish-choice" onclick="showWish(3)">
+                💗
+                <b>From the Heart</b>
+                A little emotional note
+            </button>
+
+        </div>
+
+        <div class="wish-output" id="wishOutput">
+            Your birthday magic is waiting here…
+            Choose a card above ♡
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Memories -->
+
+<section id="memories">
+
+    <div class="section-head">
+
+        <div class="eyebrow">
+            Little moments, forever memories
+        </div>
+
+        <h2>Our Memory Book 📖</h2>
+
+        <p>
+            One photo at a time — take your time with every memory.
+        </p>
+
+    </div>
+
+    <div class="panel memory-wrap">
+
+        <div class="memory-frame">
+
+            <img
+                id="memoryImage"
+                src="assets/images/memory1.png"
+                alt="Memory photo"
+            >
+
+        </div>
+
+        <div class="memory-copy">
+
+            <div class="eyebrow">
+                Memory <span id="memoryNumber">01</span>
+            </div>
+
+            <h3>
+                Every picture has a story.
+            </h3>
+
+            <p class="note" id="memoryCaption">
+                Some moments may look small, but they become
+                the memories we keep closest to our hearts.
+                Here's to every smile and every little moment.
+            </p>
+
+            <div class="counter" id="memoryCount">
+                1 / 7
+            </div>
+
+            <div class="button-row" style="justify-content:flex-start">
+
+                <button class="btn secondary" onclick="changeMemory(-1)">
+                    ← Previous
+                </button>
+
+                <button class="btn" onclick="changeMemory(1)">
+                    Next Memory →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Art gallery -->
+
+<section id="art">
+
+    <div class="section-head">
+
+        <div class="eyebrow">
+            Made of colour and imagination
+        </div>
+
+        <h2>Your Art Gallery 🎨</h2>
+
+        <p>
+            A collection of your artwork.
+            Tap any artwork to view it in a bigger size.
+        </p>
+
+    </div>
+
+    <div class="art-grid" id="artGrid"></div>
+
+</section>
+
+<!-- Her video -->
+
+<section id="video">
+
+    <div class="section-head">
+
+        <div class="eyebrow">
+            A moment to remember
+        </div>
+
+        <h2>A Little Part of You 🎬</h2>
+
+        <p>
+            A video of you, because some moments are worth
+            watching again and again.
+        </p>
+
+    </div>
+
+    <div class="panel video-box">
+
+        <p class="video-description">
+            This is your own little video, Shruti.
+            A moment that captures a part of you and deserves
+            to be remembered. Keep being yourself, keep smiling,
+            and keep making beautiful memories. ♡
+        </p>
+
+        <video controls playsinline preload="metadata">
+
+            <source
+                src="assets/video/video.mp4"
+                type="video/mp4"
+            >
+
+            Your browser does not support video playback.
+
+        </video>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+
+<footer class="footer">
+
+    Made with lots of love, pink sparkles & warm wishes
+    for Shruti Sharma ♡
+
+    <br>
+
+    Keep smiling. The world looks prettier that way.
+
+    <br>
+
+    <strong>Happy Birthday! 🎂</strong>
+
+</footer>
+
+<!-- Background music -->
+
+<audio
+    id="birthdayAudio"
+    src="assets/audio/birthday.wav"
+    preload="auto">
+</audio>
+
+<script>
+
+/* Memory photos */
+
+const memories = [
+    'memory1.png',
+    'memory2.png',
+    'memory3.jpeg',
+    'memory4.jpeg',
+    'memory5.jpeg',
+    'memory6.jpeg',
+    'memory7.jpeg'
+];
+
+let memoryIndex = 0;
+
+const memoryCaptions = [
+
+    'Some moments may look small, but they become the memories we keep closest to our hearts.',
+
+    'A little snapshot, a lot of happiness. Keep collecting moments that make you smile.',
+
+    'Every memory has its own magic — and this one deserves a special place in the book.',
+
+    'May life keep giving you beautiful reasons to laugh, dream and shine.',
+
+    'The best moments are the ones that turn into stories we tell with a smile.',
+
+    'A reminder that the simplest moments can become the most precious ones.',
+
+    'And the memory book continues… because there are so many more happy moments ahead.'
+
+];
+
+
+/* Change memory photo */
+
+function changeMemory(step) {
+
+    memoryIndex =
+        (memoryIndex + step + memories.length) % memories.length;
+
+    const img = document.getElementById('memoryImage');
+
+    img.src = 'assets/images/' + memories[memoryIndex];
+
+    document.getElementById('memoryNumber').textContent =
+        String(memoryIndex + 1).padStart(2, '0');
+
+    document.getElementById('memoryCount').textContent =
+        (memoryIndex + 1) + ' / ' + memories.length;
+
+    document.getElementById('memoryCaption').textContent =
+        memoryCaptions[memoryIndex];
+
+    img.animate(
+        [
+            {
+                opacity: 0.25,
+                transform: 'translateX(18px) scale(.98)'
+            },
+            {
+                opacity: 1,
+                transform: 'translateX(0) scale(1)'
+            }
+        ],
+        {
+            duration: 500,
+            easing: 'ease-out'
+        }
+    );
+
+}
+
+
+/* Birthday wishes */
+
+const wishes = [
+
+    'May your days be as lovely as your smile, your heart as light as a feather, and your life full of little moments that feel like magic. Happy Birthday, Shruti! 🌷',
+
+    'Today the crown belongs to you! May you always know your worth, shine in every room, and never settle for anything less than the happiness you deserve. 👑',
+
+    'May every dream you whisper to the universe find its way to you. Keep growing, glowing and believing in yourself. Your brightest chapters are still ahead! 🌈',
+
+    'Some people make ordinary days feel special just by being themselves. Keep being your wonderful self, Shruti. You deserve all the love in the world. 💗'
+
+];
+
+function showWish(i) {
+
+    const box = document.getElementById('wishOutput');
+
+    box.textContent = wishes[i];
+
+    box.animate(
+        [
+            {
+                opacity: 0,
+                transform: 'translateY(8px)'
+            },
+            {
+                opacity: 1,
+                transform: 'translateY(0)'
+            }
+        ],
+        {
+            duration: 450
+        }
+    );
+
+}
+
+
+/* Opening screen */
+
+function openSurprise() {
+
+    document.getElementById('intro').classList.add('hide');
+
+    burstConfetti();
+
+}
+
+
+/* Music play and pause */
+
+function toggleMusic() {
+
+    const audio = document.getElementById('birthdayAudio');
+
+    const button = document.getElementById('musicBtn');
+
+    if (audio.paused) {
+
+        audio.play()
+            .then(() => {
+                button.textContent = 'Ⅱ Pause Birthday Music';
+            })
+            .catch(() => {
+                button.textContent = 'Tap again to play music';
+            });
+
+    } else {
+
+        audio.pause();
+
+        button.textContent = '♫ Play Birthday Music';
+
+    }
+
+}
+
+
+/* Update music button when audio ends */
+
+document.getElementById('birthdayAudio').addEventListener('ended', function() {
+
+    document.getElementById('musicBtn').textContent =
+        '♫ Play Birthday Music';
+
+});
+
+
+/* Confetti animation */
+
+function burstConfetti() {
+
+    for (let i = 0; i < 65; i++) {
+
+        const e = document.createElement('i');
+
+        e.textContent = ['✦', '♥', '✧', '●'][i % 4];
+
+        e.style.cssText = `
+            position:fixed;
+            z-index:40;
+            left:${Math.random() * 100}vw;
+            top:-20px;
+            color:${['#ff6fae', '#ffc15c', '#b48bff', '#ff9fbd'][i % 4]};
+            font-size:${10 + Math.random() * 18}px;
+            pointer-events:none;
+            transition:transform ${2 + Math.random() * 2}s linear, opacity 3s;
+        `;
+
+        document.body.appendChild(e);
+
+        requestAnimationFrame(() => {
+
+            e.style.transform =
+                `translate(${(Math.random() - .5) * 180}px, ${innerHeight + 80}px) rotate(${Math.random() * 720}deg)`;
+
+            e.style.opacity = '0';
+
+        });
+
+        setTimeout(() => e.remove(), 4200);
+
+    }
+
+}
+
+
+/* Artwork lightbox */
+
+function closeLightbox() {
+
+    document.getElementById('lightbox').classList.remove('show');
+
+}
+
+const artGrid = document.getElementById('artGrid');
+
+/*
+   Actual image filenames:
+   art-03.jpeg to art-20.jpeg
+
+   Display labels:
+   Artwork 1 to Artwork 18
+*/
+
+for (let n = 3; n <= 20; n++) {
+
+    const file = 'art-' + String(n).padStart(2, '0') + '.jpeg';
+
+    const artworkNumber = n - 2;
+
+    const card = document.createElement('div');
+
+    card.className = 'art-card';
+
+    const img = document.createElement('img');
+
+    img.src = 'assets/images/' + file;
+
+    img.alt = 'Artwork ' + artworkNumber;
+
+    img.loading = 'lazy';
+
+    img.onerror = () => {
+        card.style.display = 'none';
+    };
+
+    img.onclick = () => {
+
+        document.getElementById('lightboxImg').src = img.src;
+
+        document.getElementById('lightbox').classList.add('show');
+
+    };
+
+    const p = document.createElement('p');
+
+    p.textContent = 'Artwork ' + artworkNumber;
+
+    card.append(img, p);
+
+    artGrid.append(card);
+
+}
+
+
+/* Floating background particles */
+
+const particleBox = document.getElementById('particles');
+
+for (let i = 0; i < 32; i++) {
+
+    const p = document.createElement('span');
+
+    p.className = 'particle';
+
+    p.textContent = ['♡', '✦', '✿', '·'][i % 4];
+
+    p.style.left = Math.random() * 100 + '%';
+
+    p.style.fontSize = (12 + Math.random() * 22) + 'px';
+
+    p.style.animationDuration = (12 + Math.random() * 18) + 's';
+
+    p.style.animationDelay = (-Math.random() * 25) + 's';
+
+    particleBox.append(p);
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,504 @@
+/* Base reset and font */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #fff;
+    background: #000815;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* Network background canvas fills screen */
+
+#network-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+
+/* Welcome overlay */
+
+#welcomeScreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 100;
+    animation: fadeIn 2s ease-out;
+}
+
+#welcomeScreen.hidden {
+    display: none;
+}
+
+#welcomeScreen img {
+    width: 200px;
+    margin-bottom: 20px;
+    animation: bunnyGlow 3s infinite;
+}
+
+#welcomeScreen h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #0ff;
+}
+
+#welcomeScreen p {
+    color: #88f;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+#welcomeScreen button {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    background: #0ff;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#welcomeScreen button:hover {
+    background: #0dd;
+}
+
+
+/* Intro section */
+
+.masthead {
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wordmark {
+    font-size: 1.5rem;
+}
+
+.music-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #0ff;
+}
+
+.music-icon {
+    font-size: 1.2rem;
+}
+
+
+/* Sections layout */
+
+.page-shell {
+    padding: 40px 20px;
+}
+
+.chapter-heading {
+    margin-bottom: 20px;
+}
+
+.chapter-number {
+    font-size: 0.9rem;
+    color: #0cc;
+    letter-spacing: 2px;
+}
+
+.chapter-heading h2 {
+    font-size: 2rem;
+    color: #0ff;
+}
+
+.chapter-heading p {
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.centered {
+    text-align: center;
+}
+
+
+/* Intro grid */
+
+.intro-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.intro-copy {
+    max-width: 500px;
+}
+
+.intro-copy h1 {
+    font-size: 2.2rem;
+}
+
+.eyebrow {
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    color: #0ff;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    margin: 20px 0;
+}
+
+.sticker-button {
+    background: #ff5d8f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.2s;
+}
+
+.sticker-button:hover {
+    transform: scale(1.05);
+}
+
+.hand-note {
+    font-size: 0.9rem;
+    color: #0cc;
+    margin-left: 10px;
+}
+
+.doodle-line {
+    color: #ccc;
+    margin-top: 15px;
+}
+
+
+/* Polaroid style */
+
+.polaroid {
+    background: #2a2a2a;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    margin: 10px;
+}
+
+.hero-polaroid .photo-window {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.hero-polaroid img {
+    width: 100%;
+}
+
+.polaroid figcaption {
+    font-size: 0.8rem;
+    text-align: center;
+    color: #aaa;
+}
+
+.memory-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.memory-card {
+    width: 250px;
+    margin: 10px;
+}
+
+.memory-image img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+
+/* Artwork gallery grid */
+
+.art-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.art-grid img {
+    width: calc(20% - 15px);
+    border-radius: 6px;
+}
+
+
+/* Letter and secret note */
+
+.letter-card,
+.secret-paper {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.letter-intro {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+.secret-lock {
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.secret-spark {
+    display: block;
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.secret-end {
+    display: block;
+    text-align: right;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+
+/* Cake and confetti */
+
+.cake-scene {
+    margin: 20px auto;
+    display: block;
+    position: relative;
+    width: 100px;
+    height: 150px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.cake-spark {
+    position: absolute;
+    font-size: 1.2rem;
+    color: #fc6;
+    animation: sparkle 1.5s infinite;
+}
+
+.flame {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 20px;
+    height: 30px;
+    background: radial-gradient(circle at 50% 100%, #ff0, #f00);
+    transform: translateX(-50%) skewY(-30deg);
+    border-radius: 50% 50% 10% 10%;
+    animation: flameGlow 1s infinite;
+}
+
+.candle,
+.cake-top,
+.cake-middle,
+.cake-bottom,
+.cake-plate {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.candle {
+    top: 0;
+    width: 8px;
+    height: 40px;
+    background: #0ff;
+}
+
+.cake-top {
+    top: 40px;
+    width: 120px;
+    height: 40px;
+    background: #f06;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.cake-middle {
+    top: 80px;
+    width: 140px;
+    height: 30px;
+    background: #f83;
+}
+
+.cake-bottom {
+    top: 110px;
+    width: 160px;
+    height: 30px;
+    background: #fa6;
+}
+
+.cake-plate {
+    top: 140px;
+    width: 180px;
+    height: 10px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+.cake-spark.spark1 {
+    top: -30px;
+    left: 40%;
+    animation-delay: 0s;
+}
+
+.cake-spark.spark2 {
+    top: -30px;
+    left: 60%;
+    animation-delay: 0.5s;
+}
+
+
+/* Countdown strip */
+
+.countdown-strip {
+    background: #0a0a1a;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+
+.countdown-label {
+    font-size: 0.8rem;
+    color: #0cc;
+    margin-right: 5px;
+}
+
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 30px 0;
+    background: #000;
+}
+
+.footer h2 {
+    font-size: 1.5rem;
+    color: #0ff;
+}
+
+.footer small {
+    color: #777;
+}
+
+
+/* Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes bunnyGlow {
+    0%,
+    100% {
+        box-shadow: 0 0 10px #0ff;
+    }
+    50% {
+        box-shadow: 0 0 30px #0ff;
+    }
+}
+
+@keyframes flameGlow {
+    0%,
+    100% {
+        filter: drop-shadow(0 0 10px #f90);
+    }
+    50% {
+        filter: drop-shadow(0 0 25px #f90);
+    }
+}
+
+@keyframes sparkle {
+    0%,
+    100% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+
+/* Confetti pieces */
+
+.confetti-piece {
+    position: absolute;
+    font-size: 1rem;
+    z-index: 100;
+    animation: confettiFall 5s ease-in;
+}
+
+@keyframes confettiFall {
+    0% {
+        opacity: 1;
+        transform: translateY(-10px) rotate(0deg);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(600px) rotate(600deg);
+    }
+}
+
+
+/* Accessibility: reduce motion */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
